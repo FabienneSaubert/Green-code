@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Site responsive avec mode sombre et menu burger. Objectif Green Code"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menuiserie Dupont | Artisan menuisier</title>
+    <link
+      rel="preload"
+      href="/minified.css"
+      as="style"
+      onload="this.rel='stylesheet'"
+    />
+    <link href="/minified.css" rel="stylesheet" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/menuisier.webp"
+      fetchpriority="high"
+    />
+  </head>
+  <body>
+    <header>
+      <nav id="nav" class="container">
+        <img
+          src="/images/pngegg_1_.webp "
+          alt="Logo des Artisans"
+          class="logo"
+          loading="lazy"
+        />
+        <button id="burger" aria-label="Bouton pour ouvrir le menu burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="menu">
+          <li><a href="#metier">Le métier</a></li>
+          <li><a href="#services">Nos savoir-faire</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="metier" class="container">
+        <div
+          class="toggle-container"
+          aria-label="Zone d'activation du mode sombre"
+        >
+          <label class="switch">
+            <input id="boutonModeSombre" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+          <span class="label-text">Mode sombre</span>
+        </div>
+        <article>
+          <h1>Le métier de menuisier</h1>
+          <p>
+            Passionné par le bois et le travail bien fait, notre atelier de
+            menuiserie artisanale conçoit et réalise des pièces uniques, sur
+            mesure, en respectant les traditions et les essences locales.
+          </p>
+          <figure>
+            <img
+              src="/images/menuisier.webp"
+              alt="Menuisier au travail"
+              fetchpriority="high"
+            />
+            <figcaption>
+              Atelier de menuiserie - savoir-faire et passion du bois.
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+      <section id="services" class="container">
+        <h2>Nos savoir-faire</h2>
+        <div class="cards">
+          <article class="card">
+            <img
+              src="/images/home-repair_769564.svg"
+              alt="Icône de menuisier"
+              loading="lazy"
+            />
+            <h3>Fabrication sur mesure</h3>
+            <p>
+              Meubles, escaliers, agencements... chaque projet est unique et
+              adapté à vos besoins.
+            </p>
+          </article>
+          <article class="card">
+            <img
+              src="/images/ribbon_15141038.svg"
+              alt="Icône de qualité"
+              loading="lazy"
+            />
+            <h3>Restauration</h3>
+            <p>
+              Nous redonnons vie à vos meubles anciens tout en préservant leur
+              authenticité.
+            </p>
+          </article>
+          <article class="card">
+            <img
+              src="/images/coverage_18820050.svg"
+              alt="Icône de démarche éco-responsable"
+              loading="lazy"
+            />
+            <h3>Éco-responsabilité</h3>
+            <p>
+              Utilisation de bois locaux et finitions naturelles pour un impact
+              réduit.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer><p>&copy; 2025 Menuiserie Dupont</p></footer>
+    <script src="/minified.js" defer></script>
+  </body>
+</html>
